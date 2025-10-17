@@ -1,0 +1,148 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Ayesha Rahman",
+    "available": true,
+    "days": ["Sunday", "Tuesday", "Thursday"],
+    "consultation_fee": 800,
+    "medical_college": "Dhaka Medical College",
+    "image": "https://i.postimg.cc/3wJkLVxF/beautiful-young-female-doctor-looking-camera-office.jpg",
+    "registration_no": "BMDC-12345",
+    "degree": "MBBS, FCPS (Medicine)",
+    "details": "Dr. Ayesha Rahman is an experienced internal medicine specialist with over ten years of expertise managing chronic conditions like diabetes, hypertension, and cardiovascular diseases. She focuses on preventive healthcare and patient education, ensuring comprehensive and personalized treatment plans. Her compassionate approach helps patients feel comfortable discussing their concerns, while her evidence-based practices guarantee effective management. Dr. Rahman integrates lifestyle guidance and modern medical techniques to promote long-term wellness. Known for her empathy and professionalism, she builds strong doctor-patient relationships, aiming to enhance overall quality of life and holistic health for her patients."
+  },
+  {
+    "id": 2,
+    "name": "Dr. Mahmud Hasan",
+    "available": false,
+    "days": ["Monday", "Wednesday", "Friday"],
+    "consultation_fee": 1000,
+    "medical_college": "Bangabandhu Sheikh Mujib Medical University",
+    "image": "https://i.postimg.cc/hjQP6BWq/young-doctor-getting-ready-work.jpg",
+    "registration_no": "BMDC-67890",
+    "degree": "MBBS, MD (Cardiology)",
+    "details": "Dr. Mahmud Hasan is a senior cardiologist specializing in advanced heart care, including coronary artery disease, arrhythmias, and heart failure management. He combines cutting-edge diagnostic techniques with individualized treatment plans. Dr. Hasan emphasizes preventive cardiology and lifestyle modifications to reduce risks, while also providing compassionate support during recovery. He actively engages in research and keeps up with innovations in cardiology. Known for clear communication and empathy, he educates patients and families to make informed decisions, creating trust and ensuring adherence to treatment plans that optimize cardiovascular health and long-term well-being."
+  },
+  {
+    "id": 3,
+    "name": "Dr. Nusrat Jahan",
+    "available": true,
+    "days": ["Saturday", "Monday", "Wednesday"],
+    "consultation_fee": 900,
+    "medical_college": "Sir Salimullah Medical College",
+    "image": "https://i.postimg.cc/K89GYzmM/woman-with-stethoscope-holding-clipboard.jpg",
+    "registration_no": "BMDC-54321",
+    "degree": "MBBS, MS (Gynecology)",
+    "details": "Dr. Nusrat Jahan is a gynecologist and obstetrician with expertise in high-risk pregnancies, prenatal and postnatal care, and minimally invasive gynecologic surgeries. She ensures personalized and compassionate care for women at all stages of reproductive health. Dr. Jahan educates patients about fertility, contraception, and overall wellness, helping them make informed decisions. She combines clinical knowledge with empathetic communication, creating a comfortable environment for patients. By staying updated with current medical research and surgical techniques, she delivers effective treatments, supports recovery, and promotes long-term health outcomes for women with diverse medical needs."
+  },
+  {
+    "id": 4,
+    "name": "Dr. Farhan Karim",
+    "available": true,
+    "days": ["Sunday", "Tuesday", "Thursday"],
+    "consultation_fee": 850,
+    "medical_college": "Rajshahi Medical College",
+    "image": "https://i.postimg.cc/BQpsh6L5/portrait-professional-medical-worker-posing-picture-with-arms-folded.jpg",
+    "registration_no": "BMDC-99887",
+    "degree": "MBBS, FCPS (Surgery)",
+    "details": "Dr. Farhan Karim is a skilled general surgeon specializing in laparoscopic and minimally invasive procedures. He manages complex abdominal and gastrointestinal surgeries with precision, focusing on patient safety and optimal recovery. Dr. Karim provides detailed preoperative guidance and post-operative care instructions to ensure smooth healing. Known for his empathetic approach, he builds trust with patients and their families while educating them about surgical procedures. He stays updated with modern surgical advancements, integrating evidence-based practices. His aim is to deliver effective, safe, and efficient surgical care that enhances patients' health and quality of life."
+  },
+  {
+    "id": 5,
+    "name": "Dr. Tasnim Chowdhury",
+    "available": false,
+    "days": ["Tuesday", "Thursday", "Saturday"],
+    "consultation_fee": 700,
+    "medical_college": "Chittagong Medical College",
+    "image": "https://i.postimg.cc/hjLNfyVx/9109680.jpg",
+    "registration_no": "BMDC-11223",
+    "degree": "MBBS, DCH (Pediatrics)",
+    "details": "Dr. Tasnim Chowdhury is a pediatrician who provides comprehensive care for infants, children, and adolescents. She specializes in preventive care, vaccinations, growth monitoring, and treatment of acute and chronic childhood illnesses. Dr. Chowdhury creates a child-friendly environment and emphasizes parental education on nutrition, hygiene, and healthy development practices. Her empathetic approach ensures children feel comfortable during consultations while promoting family involvement in care. Staying current with pediatric research and best practices, she delivers evidence-based treatments to enhance overall health, growth, and development, supporting long-term physical and emotional well-being for her young patients."
+  },
+  {
+    "id": 6,
+    "name": "Dr. Arif Hossain",
+    "available": true,
+    "days": ["Sunday", "Monday", "Wednesday"],
+    "consultation_fee": 950,
+    "medical_college": "Mymensingh Medical College",
+    "image": "https://i.postimg.cc/63f197NS/close-up-health-worker.jpg",
+    "registration_no": "BMDC-33445",
+    "degree": "MBBS, FCPS (Orthopedics)",
+    "details": "Dr. Arif Hossain is an orthopedic specialist treating bone fractures, joint injuries, and spine disorders. He offers both surgical and non-surgical solutions tailored to individual needs. Dr. Hossain emphasizes rehabilitation and preventive care, aiming to restore mobility and reduce pain. His empathetic communication ensures patients feel supported throughout treatment. Staying updated on the latest orthopedic advancements, he applies evidence-based techniques for optimal recovery. His goal is to improve patients’ quality of life by enhancing physical function, supporting active lifestyles, and providing comprehensive guidance on long-term musculoskeletal health and injury prevention."
+  },
+  {
+    "id": 7,
+    "name": "Dr. Rubina Sultana",
+    "available": true,
+    "days": ["Sunday", "Tuesday", "Thursday"],
+    "consultation_fee": 850,
+    "medical_college": "Sylhet MAG Osmani Medical College",
+    "image": "https://i.postimg.cc/769XFpgQ/portrait-female-health-worker.jpg",
+    "registration_no": "BMDC-55667",
+    "degree": "MBBS, DDV (Dermatology)",
+    "details": "Dr. Rubina Sultana is a dermatologist specializing in the treatment of skin diseases, cosmetic dermatology, and preventive skin care. She manages conditions such as acne, eczema, psoriasis, and pigmentation disorders using evidence-based methods. Dr. Sultana educates patients about daily skincare routines and lifestyle modifications to maintain healthy skin. Her compassionate and patient-centered approach ensures a comfortable environment. She keeps updated with the latest dermatology research and techniques, integrating modern solutions for optimal outcomes. Her aim is to enhance skin health, appearance, and overall confidence for each patient she treats."
+  },
+  {
+    "id": 8,
+    "name": "Dr. Tanvir Ahmed",
+    "available": false,
+    "days": ["Monday", "Wednesday", "Friday"],
+    "consultation_fee": 950,
+    "medical_college": "Comilla Medical College",
+    "image": "https://i.postimg.cc/kGnM4tRB/international-medical-student-man-blue-uniform-doctor-with-stethoscope.jpg",
+    "registration_no": "BMDC-77889",
+    "degree": "MBBS, FCPS (ENT)",
+    "details": "Dr. Tanvir Ahmed is an ENT specialist focusing on ear, nose, and throat disorders, including sinusitis, tonsillitis, hearing loss, and balance issues. He emphasizes accurate diagnosis, minimally invasive treatment, and patient education. Dr. Ahmed ensures patients understand preventive care and post-treatment guidance for lasting health benefits. Known for empathy and professionalism, he creates a supportive and comfortable environment for patients of all ages. Staying current with advancements in ENT care, he integrates modern techniques to deliver precise and effective treatment. His goal is to restore function, relieve symptoms, and improve overall quality of life."
+  },
+  {
+    "id": 9,
+    "name": "Dr. Samira Haque",
+    "available": true,
+    "days": ["Sunday", "Tuesday", "Thursday"],
+    "consultation_fee": 1000,
+    "medical_college": "Rangpur Medical College",
+    "image": "https://i.postimg.cc/WzbjjLxh/cheerful-female-doctor-with-stethoscope.jpg",
+    "registration_no": "BMDC-99001",
+    "degree": "MBBS, MD (Neurology)",
+    "details": "Dr. Samira Haque is a neurologist specializing in brain and nervous system disorders, including epilepsy, migraines, neuropathies, and neurodegenerative diseases. She provides detailed diagnostic evaluation, individualized treatment plans, and rehabilitation guidance. Dr. Haque emphasizes patient education to help individuals understand their conditions and manage symptoms effectively. Her empathetic approach fosters trust and confidence, ensuring patients feel supported throughout their care. By keeping up with the latest research and advancements in neurology, she integrates evidence-based practices to improve neurological function, quality of life, and long-term brain health for her patients."
+  },
+  {
+    "id": 10,
+    "name": "Dr. Shafiqur Rahman",
+    "available": true,
+    "days": ["Saturday", "Monday", "Wednesday"],
+    "consultation_fee": 950,
+    "medical_college": "Khulna Medical College",
+    "image": "https://i.postimg.cc/zDP43gh5/ai-generated-9019520-1280.png",
+    "registration_no": "BMDC-66778",
+    "degree": "MBBS, MS (Urology)",
+    "details": "Dr. Shafiqur Rahman is a urologist with expertise in kidney stones, urinary tract disorders, and male reproductive health. He provides diagnostic evaluation, medical and surgical treatments, and personalized care plans. Dr. Rahman educates patients on preventive strategies, post-operative care, and lifestyle modifications. His compassionate approach ensures patients feel comfortable discussing sensitive health issues. Staying updated on modern urological techniques, he integrates evidence-based interventions to achieve optimal outcomes. His goal is to improve urinary health, enhance reproductive function, and support patients in maintaining long-term well-being and quality of life."
+  },
+  {
+    "id": 11,
+    "name": "Dr. Laila Noor",
+    "available": false,
+    "days": ["Monday", "Wednesday", "Friday"],
+    "consultation_fee": 800,
+    "medical_college": "Sher-e-Bangla Medical College",
+    "image": "https://i.postimg.cc/50rp98Rk/ai-generated-9019517-1280.png",
+    "registration_no": "BMDC-22113",
+    "degree": "MBBS, FCPS (Psychiatry)",
+    "details": "Dr. Laila Noor is a psychiatrist specializing in mental health disorders such as depression, anxiety, and schizophrenia. She provides therapy, medication management, and holistic support to improve emotional and psychological well-being. Dr. Noor emphasizes patient-centered care, creating a safe and empathetic environment for open discussion. She educates patients and families about coping strategies, stress management, and mental health awareness. Staying current with research in psychiatry, she integrates evidence-based practices for effective outcomes. Her goal is to promote mental wellness, resilience, and long-term stability, helping patients lead fulfilling and balanced lives."
+  },
+  {
+    "id": 12,
+    "name": "Dr. Kamrul Islam",
+    "available": true,
+    "days": ["Sunday", "Tuesday", "Thursday"],
+    "consultation_fee": 900,
+    "medical_college": "Barishal Medical College",
+    "image": "https://i.postimg.cc/6Q3m96QR/ai-generated-9019518-1280.png",
+    "registration_no": "BMDC-44332",
+    "degree": "MBBS, MD (Nephrology)",
+    "details": "Dr. Kamrul Islam is a nephrologist specializing in kidney diseases, dialysis, and transplant follow-up care. He manages chronic kidney disease, hypertension-related renal issues, and electrolyte imbalances. Dr. Islam emphasizes preventive strategies, patient education, and individualized treatment plans. His empathetic communication ensures patients understand their condition and adhere to therapy effectively. Staying updated with current research and nephrology innovations, he integrates modern treatments to optimize kidney function. His goal is to improve renal health, enhance quality of life, and provide ongoing support for long-term management of kidney-related conditions."
+  }
+]
+
+
